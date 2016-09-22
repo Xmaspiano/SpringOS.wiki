@@ -7,3 +7,5 @@ Welcome to the SpringOS wiki!
 持久层:hibernate Jpa "SpringDataJpa"
 
 数据库:MySql
+
+[项目演示](http://xmas.oschina.mopaasapp.com/home/)
